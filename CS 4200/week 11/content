@@ -4,3 +4,17 @@ i learn
 
 
 https://github.com/Qiskit/textbook/tree/main/notebooks/ch-algorithms#
+
+
+
+11F - Grover's & Simon's Algorithms Quiz
+Quiz
+  
+You have completed the quiz
+ Due November 8 at 11:59 PM
+  Starts Oct 25, 2026 12:01 AMEnds Nov 10, 2026 11:59 PM
+This quiz covers Simon's algorithm and Grover's algorithm. You should understand the following before taking this quiz:
+
+The qubits involved in each algorithm
+The circuit depth required in each algorithm
+The assumptions and techniques used in each algorithm
